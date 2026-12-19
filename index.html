@@ -3,214 +3,179 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Milton Community Robotics | FRC Team 11912</title>
-<meta name="claude:search" content="The website of Milton Community Robotics, a community not-for-profit in Milton, Ontario that runs FIRST Robotics Competition Team 11912. A bold blue and orange team site with an illustrated robot, mission, programs, season timeline, sponsorship and contact sections.">
-<meta name="description" content="Milton Community Robotics is an independent, community-based not-for-profit in Milton, Ontario, Canada, and home of FIRST Robotics Competition Team 11912.">
+<title>FRC Team 11912 | Milton Community Robotics</title>
+<meta name="claude:search" content="Website for FIRST Robotics Competition Team 11912, run by Milton Community Robotics, a not-for-profit in Milton, Ontario. A plain black, white and red team site with a large team number, mission, how the team works, season dates, sponsorship levels and contact.">
+<meta name="description" content="FIRST Robotics Competition Team 11912 is run by Milton Community Robotics, an independent, community-based not-for-profit in Milton, Ontario, Canada.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav" id="nav">
+<header class="top" id="top">
   <div class="wrap">
-    <a class="logo" href="#top"><b>11912</b> Milton Community Robotics</a>
-    <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
-    <nav class="links" id="links">
+    <a class="mark" href="#home"><span class="num">11912</span><span>Milton Community Robotics</span></a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
       <a href="#about">About</a>
-      <a href="#programs">Programs</a>
+      <a href="#team">Team</a>
       <a href="#season">Season</a>
-      <a href="#sponsor">Sponsor</a>
+      <a href="#sponsors">Sponsors</a>
       <a href="#join">Join</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
-<main id="top">
+<main id="home">
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="kicker">FIRST Robotics Competition Team 11912 &middot; Milton, Ontario, Canada</p>
-        <h1>Milton Community Robotics</h1>
-        <p class="lead">An independent, community-based not-for-profit where Milton students design, build and program competition robots.</p>
-        <div class="cta">
-          <a class="btn hot" href="#sponsor">Sponsor the team</a>
-          <a class="btn" href="#join">Join us</a>
-        </div>
+        <p class="big">119<em>12</em></p>
+        <h1>FIRST Robotics Competition Team 11912</h1>
       </div>
-      <div class="art" aria-hidden="true">
-        <svg viewBox="0 0 560 420" role="img">
-          <defs>
-            <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/></pattern>
-            <linearGradient id="m" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e9ecf7"/><stop offset="1" stop-color="#b9c0d8"/></linearGradient>
-          </defs>
-          <rect x="0" y="0" width="560" height="420" rx="24" fill="#0b1a7a"/>
-          <rect x="0" y="0" width="560" height="420" rx="24" fill="url(#g)"/>
-          <path d="M0 330H560" stroke="#ffffff" stroke-opacity=".35" stroke-width="4" stroke-dasharray="18 14"/>
-          <ellipse cx="270" cy="352" rx="190" ry="16" fill="#000" opacity=".35"/>
-          <!-- elevator mast -->
-          <rect x="226" y="70" width="18" height="200" rx="4" fill="url(#m)"/>
-          <rect x="268" y="70" width="18" height="200" rx="4" fill="url(#m)"/>
-          <rect x="222" y="62" width="68" height="14" rx="4" fill="#d6dbee"/>
-          <rect x="236" y="110" width="40" height="70" rx="6" fill="#ff5a1f"/>
-          <!-- arm and intake -->
-          <path d="M276 130 L392 92" stroke="#e9ecf7" stroke-width="16" stroke-linecap="round"/>
-          <circle cx="276" cy="130" r="14" fill="#ff5a1f"/>
-          <rect x="384" y="70" width="58" height="44" rx="10" fill="#e9ecf7"/>
-          <circle cx="398" cy="92" r="9" fill="#0b1a7a"/><circle cx="428" cy="92" r="9" fill="#0b1a7a"/>
-          <circle cx="470" cy="98" r="22" fill="#ff5a1f"/><circle cx="470" cy="98" r="10" fill="#0b1a7a"/>
-          <!-- chassis -->
-          <rect x="110" y="250" width="320" height="56" rx="10" fill="#cfd5ea"/>
-          <rect x="128" y="238" width="284" height="20" rx="6" fill="#e9ecf7"/>
-          <!-- bumpers -->
-          <rect x="92" y="274" width="356" height="52" rx="14" fill="#d7263d"/>
-          <text x="270" y="312" text-anchor="middle" font-family="Archivo, Arial Black, sans-serif" font-weight="900" font-size="38" fill="#ffffff" letter-spacing="2">11912</text>
-          <!-- wheels -->
-          <circle cx="150" cy="332" r="18" fill="#111633"/><circle cx="150" cy="332" r="7" fill="#9aa3c7"/>
-          <circle cx="390" cy="332" r="18" fill="#111633"/><circle cx="390" cy="332" r="7" fill="#9aa3c7"/>
-          <!-- game pieces -->
-          <circle cx="60" cy="318" r="16" fill="none" stroke="#ff5a1f" stroke-width="9"/>
-          <circle cx="516" cy="318" r="16" fill="none" stroke="#ff5a1f" stroke-width="9"/>
-          <!-- status light -->
-          <rect x="300" y="214" width="26" height="16" rx="4" fill="#5cf0a5"/>
-        </svg>
+      <div class="intro">
+        <p class="where">Milton, Ontario, Canada</p>
+        <p>We're a rookie FRC team run by Milton Community Robotics, an independent, community-based not-for-profit. Students design, build, program and compete with a full-size robot, working with volunteer mentors. 2027 is our first season.</p>
+        <div class="btns">
+          <a class="btn fill" href="#sponsors">Sponsor the team</a>
+          <a class="btn" href="#join">Join the team</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <div class="band">
+  <div class="strip">
     <div class="wrap">
-      <div><b>11912</b><span>FRC team number</span></div>
-      <div><b>2027</b><span>Rookie season</span></div>
-      <div><b>Milton</b><span>Ontario, Canada</span></div>
-      <div><b>Not-for-profit</b><span>Community-based</span></div>
+      <dl>
+        <div><dt>Team number</dt><dd>11912</dd></div>
+        <div><dt>First season</dt><dd>2027</dd></div>
+        <div><dt>Home</dt><dd>Milton, Ontario</dd></div>
+        <div><dt>Run by</dt><dd>Milton Community Robotics</dd></div>
+      </dl>
     </div>
   </div>
 
-  <section class="s" id="about">
-    <div class="wrap two">
+  <section class="sec" id="about">
+    <div class="wrap head">
+      <h2>About us</h2>
       <div>
-        <h2>Built by the community, for the community</h2>
-        <p>Milton Community Robotics is an independent, community-based not-for-profit robotics organization. We run FIRST Robotics Competition Team 11912, where high school students from the Milton area design, build and program a competition robot with help from volunteer mentors.</p>
-        <p class="mission">Our mission is to give young people in Milton hands-on experience in engineering, programming and business, and to grow a robotics community that is open to every student, whatever their background or experience.</p>
+        <p class="mission">Our mission is to give young people in Milton hands-on experience in engineering, programming and business by building competition robots together, and to build a robotics program that lasts for the students who come after us.</p>
+        <p>Milton Community Robotics is a not-for-profit organization that runs FIRST Robotics Competition Team 11912. It's community-based and independent: students from across Milton, parent volunteers and mentors from local industry run it together.</p>
+        <table class="facts">
+          <tr><th scope="row">Organization</th><td>Milton Community Robotics</td></tr>
+          <tr><th scope="row">Status</th><td>Independent, community-based not-for-profit</td></tr>
+          <tr><th scope="row">Ontario Corporation Number</th><td>1001839356</td></tr>
+          <tr><th scope="row">Program</th><td>FIRST Robotics Competition Team 11912</td></tr>
+          <tr><th scope="row">Location</th><td>Milton, Ontario, Canada</td></tr>
+        </table>
       </div>
-      <dl class="facts">
-        <div><dt>Organization</dt><dd>Milton Community Robotics</dd></div>
-        <div><dt>Type</dt><dd>Independent, community-based not-for-profit</dd></div>
-        <div><dt>Ontario Corporation Number</dt><dd>1001839356</dd></div>
-        <div><dt>Team</dt><dd>FIRST Robotics Competition Team 11912</dd></div>
-        <div><dt>Location</dt><dd>Milton, Ontario, Canada</dd></div>
-      </dl>
     </div>
   </section>
 
-  <section class="s" id="programs">
-    <div class="wrap">
-      <h2>What we do</h2>
-      <p>Every member learns by doing, on real engineering problems with real deadlines.</p>
-      <div class="grid">
-        <div class="card">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><rect x="8" y="22" width="32" height="14" rx="3"/><path d="M18 22V10h12v12M14 40a3 3 0 1 0 0-.1M34 40a3 3 0 1 0 0-.1"/></svg>
-          <h3>FRC Team 11912</h3>
-          <p>Each January, FIRST reveals a new game. The team designs, builds and programs a robot to play it, then competes against teams from across Ontario.</p>
-        </div>
-        <div class="card">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><path d="M16 14 6 24l10 10M32 14l10 10-10 10M27 10l-6 28"/></svg>
-          <h3>Skills training</h3>
-          <p>CAD design in Onshape, robot programming in Java, wiring and electrical systems, and the business side of running a team.</p>
-        </div>
-        <div class="card">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><circle cx="17" cy="16" r="6"/><circle cx="33" cy="18" r="5"/><path d="M6 38c1-8 6-12 11-12s10 4 11 12M28 38c1-6 3-9 6-9s6 3 7 9"/></svg>
-          <h3>Mentorship</h3>
-          <p>Volunteer mentors with engineering, technical and business experience coach students, and experienced members teach newer ones.</p>
-        </div>
-        <div class="card">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><path d="M24 42s-15-9-15-20a8 8 0 0 1 15-4 8 8 0 0 1 15 4c0 11-15 20-15 20z"/></svg>
-          <h3>Community involvement</h3>
-          <p>We share what we build through demonstrations and local events, and partner with Milton businesses and groups that support STEM education.</p>
+  <section class="sec alt" id="team">
+    <div class="wrap head">
+      <h2>How the team works</h2>
+      <div>
+        <!-- Team photo: add an image file to the repo, then remove "hidden" below and set src and alt. -->
+        <figure class="photo" hidden><img alt=""><figcaption></figcaption></figure>
+        <p>Every member picks an area and learns it by doing it, on a real robot with a real deadline.</p>
+        <div class="areas">
+          <div><h3>Design and mechanical</h3><p>Design parts in Onshape, prototype mechanisms and build the robot.</p></div>
+          <div><h3>Electrical</h3><p>Wire the robot's power, motors and sensors, and keep it running at events.</p></div>
+          <div><h3>Programming</h3><p>Write the robot code in Java, from driver controls to autonomous routines.</p></div>
+          <div><h3>Business and outreach</h3><p>Run sponsorship, budgets, the website and social media, and bring robotics to the Milton community.</p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="s" id="season">
-    <div class="wrap">
-      <h2>Our rookie season</h2>
-      <p>2027 is Team 11912's first season in the FIRST Robotics Competition.</p>
-      <ol class="steps">
-        <li class="now"><small>Now</small><b>Training</b><p>Members learn CAD, programming and electrical skills before the game is revealed.</p></li>
-        <li><small>January 2027</small><b>Kickoff</b><p>FIRST reveals the season's game and build season begins.</p></li>
-        <li><small>Winter 2027</small><b>Build season</b><p>The team designs, builds and tests its first robot.</p></li>
-        <li><small>Spring 2027</small><b>Competition</b><p>Team 11912 competes at Ontario district events.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="s sponsor" id="sponsor">
-    <div class="wrap">
-      <h2>Power a rookie team</h2>
-      <p>FIRST teams are funded by their communities. Sponsorship pays for event registration, robot parts and materials, tools, safety gear and travel, and keeps the program open to every student.</p>
-      <div class="grid">
-        <div class="card">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><rect x="6" y="12" width="36" height="24" rx="4"/><circle cx="24" cy="24" r="5"/></svg>
-          <h3>Financial support</h3>
-          <p>Every contribution goes into the robot, the competitions and the students.</p>
-        </div>
-        <div class="card">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><path d="M8 18 24 8l16 10v18L24 44 8 36z"/><path d="M8 18l16 10 16-10M24 28v16"/></svg>
-          <h3>In-kind support</h3>
-          <p>Materials, parts, machining time, software and workspace help as much as funding does.</p>
-        </div>
-        <div class="card">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><path d="M14 30 8 40M34 30l6 10"/><circle cx="24" cy="18" r="10"/><path d="M20 18l3 3 6-6"/></svg>
-          <h3>Expertise</h3>
-          <p>Engineers, programmers and business professionals can mentor students in real industry skills.</p>
-        </div>
-      </div>
-      <p style="margin-top:28px;font-weight:700">Sponsors are recognized on:</p>
-      <ul class="recog"><li>The robot</li><li>Team shirts</li><li>This website</li><li>Our social media</li><li>Events and outreach</li></ul>
-      <div class="cta"><a class="btn" href="#contact">Get the sponsorship package</a></div>
-    </div>
-  </section>
-
-  <section class="s join" id="join">
-    <div class="wrap">
-      <h2>Get involved</h2>
-      <div class="grid">
-        <div class="card"><h3>Students</h3><p>High school students in the Milton area are welcome. No experience needed: we train new members in every part of the team.</p></div>
-        <div class="card"><h3>Mentors and volunteers</h3><p>Adults who can share technical, business or organizational skills, or simply their time, are always welcome.</p></div>
-        <div class="card"><h3>Families and neighbours</h3><p>Come see the robot at our events, cheer us on and help spread the word.</p></div>
+  <section class="sec" id="season">
+    <div class="wrap head">
+      <h2>2027 season</h2>
+      <div>
+        <p>Our rookie season. Here's where we are and what's next.</p>
+        <table class="season">
+          <tr class="now"><td>Now</td><td>Training in CAD, programming and electrical, and finding sponsors.</td></tr>
+          <tr><td>January 2027</td><td>FIRST kickoff: the season's game is revealed and build season starts.</td></tr>
+          <tr><td>Winter 2027</td><td>Design, build and test our first robot.</td></tr>
+          <tr><td>Spring 2027</td><td>Compete at Ontario district events.</td></tr>
+        </table>
       </div>
     </div>
   </section>
 
-  <section class="s contact" id="contact">
-    <div class="wrap">
-      <h2>Talk to us</h2>
-      <p>Questions about sponsorship, joining or mentoring? Email the team.</p>
-      <a class="mail" href="mailto:info@11912.ca">info@11912.ca</a>
-      <p>Milton Community Robotics &middot; Milton, Ontario, Canada</p>
+  <section class="sec alt" id="sponsors">
+    <div class="wrap head">
+      <h2>Sponsors</h2>
+      <div>
+        <p>A FIRST team is funded by its community. Sponsorship pays for robot parts and materials, tools, safety equipment, competition registration, transportation, training and outreach, and builds resources the team can reuse every season. As a founding team, our first sponsors help set up the program from day one.</p>
+        <!-- Sponsor logos: once sponsors are confirmed, add a list of logos here. -->
+        <h3>Sponsorship levels (CAD)</h3>
+        <table class="tiers stack">
+          <thead><tr><th>Level</th><th>Amount</th><th>Recognition</th></tr></thead>
+          <tbody>
+            <tr><td>Community Partner</td><td>$500+</td><td>Recognition in team sponsor acknowledgements.</td></tr>
+            <tr><td>Bronze Partner</td><td>$1,000+</td><td>Above, plus your name on a team display or sponsor page.</td></tr>
+            <tr><td>Silver Partner</td><td>$2,500+</td><td>Above, plus your logo on a team banner or team apparel.</td></tr>
+            <tr><td>Gold Partner, Founding Sponsor</td><td>$5,000+</td><td>Above, plus prominent recognition, a student progress update and a possible team demonstration.</td></tr>
+            <tr><td>Lead Partner, Founding Sponsor</td><td>$10,000+</td><td>Above, plus a tailored recognition plan and a season-end update or presentation.</td></tr>
+            <tr><td>Custom Season Partner</td><td>$15,000+</td><td>Season-long recognition and a student-led presentation or demonstration.</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Recognition is agreed with each sponsor in advance. Multi-year and custom contributions are welcome.</p>
+        <h3 style="margin-top:36px">In-kind support</h3>
+        <ul class="inkind">
+          <li><b>Manufacturing</b>CNC machining, sheet metal fabrication, powder coating</li>
+          <li><b>Engineering</b>CAD, automation, electrical and programming expertise</li>
+          <li><b>Equipment</b>Hand tools, power tools, computers, safety equipment</li>
+          <li><b>Materials</b>Aluminum, plastics, fasteners, electrical components</li>
+          <li><b>Operations</b>Transportation, storage, printing, meals</li>
+          <li><b>Mentorship</b>Employee volunteers and technical training</li>
+        </ul>
+        <div class="btns"><a class="btn fill" href="#contact">Ask for our sponsorship package</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="join">
+    <div class="wrap head">
+      <h2>Join us</h2>
+      <div>
+        <p><strong>Students.</strong> If you're in high school in the Milton area, you can join. You don't need any experience. We'll teach you.</p>
+        <p><strong>Mentors and volunteers.</strong> If you work in engineering, software, manufacturing or business, or you just have time to give, we'd love your help. Mentors complete FIRST's screening and training.</p>
+        <p><strong>Everyone else.</strong> Come see the robot at our events and tell people about the team.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec contact" id="contact">
+    <div class="wrap head">
+      <h2>Contact</h2>
+      <div>
+        <p>For sponsorship, joining or mentoring, email the team.</p>
+        <p><a class="mail" href="mailto:info@11912.ca">info@11912.ca</a></p>
+        <p>Milton Community Robotics<br>Milton, Ontario, Canada</p>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>&copy; 2026 Milton Community Robotics &middot; Ontario Corporation Number 1001839356</p>
+    <p>&copy; 2026 Milton Community Robotics. Ontario Corporation Number 1001839356.</p>
     <p>FIRST&reg; and FIRST&reg; Robotics Competition are registered trademarks of FIRST. Milton Community Robotics is an independent organization.</p>
   </div>
 </footer>
 <script>
 {
-  const nav = document.getElementById('nav'), btn = document.getElementById('menu');
-  btn.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open);
-  });
-  document.querySelectorAll('#links a').forEach(a => a.addEventListener('click', () => {
-    nav.classList.remove('open'); btn.setAttribute('aria-expanded', false);
-  }));
+  const top = document.getElementById('top'), btn = document.getElementById('menu');
+  btn.addEventListener('click', () => btn.setAttribute('aria-expanded', top.classList.toggle('open')));
+  document.querySelectorAll('#nav a').forEach(a => a.addEventListener('click', () => { top.classList.remove('open'); btn.setAttribute('aria-expanded', false); }));
+  for (const t of document.querySelectorAll('.stack')) {
+    const h = [...t.querySelectorAll('thead th')].map(th => th.textContent);
+    t.querySelectorAll('tbody tr').forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = h[i] || ''));
+  }
 }
 </script>
 </body>
