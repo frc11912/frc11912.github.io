@@ -14,7 +14,7 @@ The menu and the footer are copied into every page. If you change a menu item, t
 
 ## Things you'll probably want to change
 
-**Add to "So far".** Copy a table row in `season.html`, put the newest one on top and give it the next letter.
+**Add to "So far".** Copy a table row in `season.html`, put the newest one on top.
 
 **Add a photo.** Put it in `img` (about 1600px wide is plenty) and paste this between two sections:
 
@@ -31,7 +31,9 @@ Get an OK from anyone in the photo first.
 
 **Change a date.** It's in two places in `season.html`, the drawing and the table under it.
 
-**When there's a real robot.** Take out "This isn't our robot" on the home page and the last line of every footer, and swap the pictures.
+**When there's a real robot.** Take out the last line of every footer and swap the pictures.
+
+**Keep the text to facts.** No captions that explain the pictures or tell people to scroll.
 
 ## How the opening works
 
